@@ -1,0 +1,3 @@
+ps aux | grep staryes-reports
+kill <PID>
+nohup ./staryes-reports > output.log 2>&1 &
