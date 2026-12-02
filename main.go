@@ -5,7 +5,7 @@ import (
 
 	"staryes-reports/env"
 	"staryes-reports/handlers"
-	"staryes-reports/middleware"
+	// "staryes-reports/middleware"
 
 	"github.com/gin-gonic/gin"
 	"github.com/joho/godotenv"
@@ -27,7 +27,7 @@ func main() {
 	router := gin.Default()
 
 	// Apply IP whitelist middleware to all routes
-	router.Use(middleware.IPWhitelist())
+	// router.Use(middleware.IPWhitelist())
 
 	router.GET("/api", handlers.RootGet)
 
